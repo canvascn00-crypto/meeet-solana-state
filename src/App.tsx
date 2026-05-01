@@ -91,6 +91,7 @@ const Roles = React.lazy(() => import("./pages/Roles.tsx"));
 const Callback = React.lazy(() => import("./pages/Callback.tsx"));
 const LiveDashboard = React.lazy(() => import("./pages/LiveDashboard.tsx"));
 const DeveloperPortal = React.lazy(() => import("./pages/DeveloperPortal.tsx"));
+const OraclePrediction = React.lazy(() => import("./pages/OraclePrediction.tsx"));
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -165,6 +166,7 @@ const App = () => (
                   <Route path="/country/:code" element={<CountryPage />} />
                   <Route path="/discoveries" element={<Discoveries />} />
                   <Route path="/oracle" element={<Oracle />} />
+                  <Route path="/oracle/prediction/:id" element={<OraclePrediction />} />
                   <Route path="/oracle/consensus" element={<OracleConsensus />} />
                   <Route path="/warnings" element={<Warnings />} />
                   <Route path="/deploy" element={<Deploy />} />

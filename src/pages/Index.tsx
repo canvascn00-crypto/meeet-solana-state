@@ -10,6 +10,7 @@ import LiveTicker from "@/components/LiveTicker";
 import CortexSection from "@/components/civilization/CortexSection";
 import WelcomeOnboarding from "@/components/WelcomeOnboarding";
 import { ArrowRight, FlaskConical, Swords, Coins } from "lucide-react";
+import MeeetOracle from "@/components/MeeetOracle";
 
 /* ── Section 2: Live Stats Bar ── */
 const LiveStatsBar = () => {
@@ -200,6 +201,7 @@ const Index = () => {
           <LiveTicker />
           <LiveStatsBar />
           <FeatureCards />
+          <MeeetOracle />
           <LatestDiscoveries />
         </main>
         <Footer />
